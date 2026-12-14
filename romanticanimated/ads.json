@@ -1,11 +1,13 @@
 {
-  "ad_provider": "admob",
+  "show_ads": true,
+  "primary_ads": "admob",
   "admob_banner_id": "ca-app-pub-9174953450144507/3533064862",
-  "admob_interstitial_id": "ca-app-pub-9174953450144507/4518843473",
-  "admob_rewarded_id": "ca-app-pub-9174953450144507/9906901522",
+  "admob_banner_id_2": "ca-app-pub-9174953450144507/1529411846",
+  "admob_banner_id_3": "ca-app-pub-9174953450144507/4977702261",
+  "admob_inter_id": "ca-app-pub-9174953450144507/4518843473",
+  "admob_inter_id_2": "ca-app-pub-9174953450144507/7165202707",
   "admob_native_id": "ca-app-pub-9174953450144507/7740940590",
-  "fan_banner_id": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
-  "fan_interstitial_id": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
-  "fan_rewarded_id": "VID_HD_16_9_15S_APP_INSTALL#YOUR_PLACEMENT_ID",
-  "fan_native_id": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID"
+  "admob_native_id_2": "ca-app-pub-9174953450144507/2455480707",
+  "admob_native_id_3": "ca-app-pub-9174953450144507/1142399032",
+  "admob_reward_id": "ca-app-pub-9174953450144507/9906901522"
 }
