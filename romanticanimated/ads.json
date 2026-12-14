@@ -1,6 +1,7 @@
 {
   "show_ads": true,
-  "primary_ads": "admob",
+  "primary_ads": "yandex",
+
   "admob_banner_id": "ca-app-pub-9174953450144507/3533064862",
   "admob_banner_id_2": "ca-app-pub-9174953450144507/1529411846",
   "admob_banner_id_3": "ca-app-pub-9174953450144507/4977702261",
@@ -9,5 +10,16 @@
   "admob_native_id": "ca-app-pub-9174953450144507/7740940590",
   "admob_native_id_2": "ca-app-pub-9174953450144507/2455480707",
   "admob_native_id_3": "ca-app-pub-9174953450144507/1142399032",
-  "admob_reward_id": "ca-app-pub-9174953450144507/9906901522"
+  "admob_native_smart_id": "ca-app-pub-9174953450144507/7740940590",
+  "admob_reward_id": "ca-app-pub-9174953450144507/9906901522",
+
+  "yandex_banner_id": "demo-banner-yandex",
+  "yandex_banner_id_2": "demo-banner-yandex",
+  "yandex_banner_id_3": "demo-banner-yandex",
+  "yandex_inter_id": "demo-interstitial-yandex",
+  "yandex_inter_id_2": "demo-interstitial-yandex",
+  "yandex_native_id": "demo-native-banner-yandex",
+  "yandex_native_id_2": "demo-native-banner-yandex",
+  "yandex_native_id_3": "demo-native-banner-yandex",
+  "yandex_reward_id": "demo-rewarded-yandex"
 }
