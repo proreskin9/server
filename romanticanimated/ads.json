@@ -13,13 +13,13 @@
   "admob_native_smart_id": "ca-app-pub-9174953450144507/7740940590",
   "admob_reward_id": "ca-app-pub-9174953450144507/9906901522",
 
-  "yandex_banner_id": "demo-banner-yandex",
-  "yandex_banner_id_2": "demo-banner-yandex",
-  "yandex_banner_id_3": "demo-banner-yandex",
-  "yandex_inter_id": "demo-interstitial-yandex",
-  "yandex_inter_id_2": "demo-interstitial-yandex",
-  "yandex_native_id": "demo-native-banner-yandex",
-  "yandex_native_id_2": "demo-native-banner-yandex",
-  "yandex_native_id_3": "demo-native-banner-yandex",
-  "yandex_reward_id": "demo-rewarded-yandex"
+  "yandex_banner_id": "R-M-19320226-1",
+  "yandex_banner_id_2": "R-M-19320226-5",
+  "yandex_banner_id_3": "R-M-19320226-6",
+  "yandex_inter_id": "R-M-19320226-3",
+  "yandex_inter_id_2": "R-M-19320226-7",
+  "yandex_native_id": "R-M-19320226-2",
+  "yandex_native_id_2": "R-M-19320226-9",
+  "yandex_native_id_3": "R-M-19320226-10",
+  "yandex_reward_id": "R-M-19320226-4"
 }
