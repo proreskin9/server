@@ -1,6 +1,6 @@
 {
   "show_ads": true,
-  "primary_ads": "yandex",
+  "primary_ads": "admob",
 
   "admob_banner_id": "ca-app-pub-9174953450144507/3533064862",
   "admob_banner_id_2": "ca-app-pub-9174953450144507/1529411846",
